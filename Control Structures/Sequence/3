@@ -1,0 +1,15 @@
+#include <iostream>
+using namespace std;
+int main(){
+    double annual_income, years, cumulative_earnings, NumofPaychecks;
+    cout<<"Annual Income? ";
+    cin>>annual_income;
+    cout<<  "Years? ";
+    cin>>years;    
+
+    cumulative_earnings = annual_income *  years;
+    NumofPaychecks =  years*12;
+
+    cout<< "Cumulative earnings = " <<  cumulative_earnings <<endl;
+    cout<< "Number of monthly paychecks = "<< NumofPaychecks<<endl;
+        }
