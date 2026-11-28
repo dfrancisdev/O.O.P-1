@@ -1,0 +1,12 @@
+#include <iostream>
+using namespace std;
+int main(){
+    double current_annual_income, percentage_change, new_annual_income;
+    cout<<  "enter percentage change =  ";
+    cin>>percentage_change;
+    cout<< " enter annual income = ";
+    cin>>current_annual_income;
+
+    new_annual_income = current_annual_income * (1 + percentage_change / 100.0);
+     cout<< "new annual income = "<< new_annual_income<<endl;   
+}
