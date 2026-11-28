@@ -1,0 +1,15 @@
+# include <iostream>
+using namespace std;
+int annual_income, payment_per_year;
+double individual_paycheck;
+
+
+int main(){
+cout<<"enter annual income ";
+cin>> annual_income;
+cout << "enter rate of payment per year ";
+cin>> payment_per_year;
+    individual_paycheck = annual_income/payment_per_year;
+    cout<<  individual_paycheck << " individual paychecks"<<endl;
+return 0;    
+}
