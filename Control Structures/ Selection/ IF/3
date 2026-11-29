@@ -1,0 +1,31 @@
+#include <iostream>
+using namespace std;
+int main(){
+    double units, rate1, rate2, rate3, charges;
+    char tier;
+    
+    cout<< "Units = ";
+    cin >> units;
+
+    rate1 = 15;
+    rate2 = 20;
+    rate3 = 30;
+    
+
+    if (units <= 0)
+       cout << "invalid input";
+    else if (units <= 100)
+        charges = units * rate1;
+    else if (units <= 200)
+         charges = units * rate2;
+    else 
+          charges = units * rate3;
+
+    cout << "Charges = " << charges << endl;
+
+    return 0;
+    
+        
+        
+    
+}
