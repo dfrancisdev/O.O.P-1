@@ -1,0 +1,43 @@
+#include <iostream>
+using namespace std;
+
+int main(){
+    
+    int  num1, num2;
+    char op;
+
+    cout << "input num 1 ";
+    cin >> num1;
+    cout << "input num 2 ";
+    cin >> num2;
+    cout << "input operator ";
+    cin >> op;
+
+    switch(op){
+        case '+': 
+             cout << "result" << num1 + num2;
+             break;
+        case '-': 
+             cout << "result" << num1 - num2;
+             break;
+        case '*': 
+             cout<< "result" << num1 * num2;
+             break;     
+        
+        case '/': 
+            if (num2 !=0)
+                cout<< "result" << num1/num2 << endl;
+             else 
+                cout << "cannot divide by zero" << endl;
+       case '%':
+              if (num2 !=0)
+                cout<< "result" << num1%num2 << endl;
+              else 
+                cout << "cannot divide by zero" << endl;
+       default :
+                cout << "invalid operator";
+                     break;
+    }
+
+    return 0;
+}
