@@ -1,0 +1,24 @@
+#include <iostream>
+using namespace std;
+
+class Base {
+public:
+    int x = 3;
+};
+
+class MidA : public Base {
+};
+
+class MidB {
+public:
+    int y = 9;
+};
+
+class FinalClass : public MidA, public MidB {
+};
+
+int main() {
+    FinalClass f;
+    cout << f.x + f.y << endl;
+    return 0;
+}
