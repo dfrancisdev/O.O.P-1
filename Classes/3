@@ -1,0 +1,31 @@
+#include <iostream>
+using namespace std;
+
+class Base {
+private:
+    int x = 3;
+
+protected:
+    int y = 9;
+
+public:
+    int getX() {
+        return x;
+    }
+};
+
+class Child : public Base {
+public:
+    int getY() {
+        return y; // Allowed because y is protected in Base
+    }
+};
+
+int main() {
+    Base b;
+    Child c;
+
+    cout << b.getX()<< " " << c.getY() << endl;
+    // b.x and b.y are not directly accessible here in main()
+    return 0;
+}
