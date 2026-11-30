@@ -1,0 +1,29 @@
+# include <iostream>
+using namespace std;
+
+class Holder{
+
+private: 
+    int x=4;
+    
+protected:
+    int y=6;
+    
+public:
+    int readyx(){
+    return x;}
+    
+};
+class SubHolder:public Holder{
+public:
+    int readyy(){
+    return y;}
+    
+    
+};
+int main(){
+   Holder h;
+   SubHolder s;
+
+    cout << h.readyx() << " "<< s. readyy()<<'\n';
+}
