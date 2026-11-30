@@ -1,0 +1,14 @@
+# include <iostream>
+using namespace std;
+
+class Box{
+    
+    int y=9;
+    int x=3;
+
+};
+
+int main(){
+    Box b;
+    cout << "ready"<<b.y<< endl;
+}
