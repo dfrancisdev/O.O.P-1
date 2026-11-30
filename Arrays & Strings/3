@@ -1,0 +1,12 @@
+#include <iostream>
+using namespace std;
+
+int main() {
+    int x = 8;
+    int *p = &x;
+
+    *p = *p + 4;
+    cout << "Updated x: " << x << endl;
+
+    return 0;
+}
