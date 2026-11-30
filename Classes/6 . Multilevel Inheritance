@@ -1,0 +1,21 @@
+#include <iostream>
+using namespace std;
+
+class LevelOne {
+public:
+    int x = 3;
+};
+
+class LevelTwo : public LevelOne {
+public:
+    int y = 9;
+};
+
+class LevelThree : public LevelTwo {
+};
+
+int main() {
+    LevelThree t;
+    cout << t.y - t.x << endl;
+    return 0;
+}
