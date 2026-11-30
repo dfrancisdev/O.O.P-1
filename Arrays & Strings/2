@@ -1,0 +1,16 @@
+# include <iostream>
+using namespace std;
+
+int main(){
+    int x,y,i;
+
+    x=6;
+    y=2;
+   
+    int array[4]={6,2,12,4};
+
+    for (i=0; i<4; i++)
+    cout<<array[i]<<" "; 
+        
+   
+    return 0;}
