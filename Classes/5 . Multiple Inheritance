@@ -1,0 +1,21 @@
+#include <iostream>
+using namespace std;
+
+class Left {
+public:
+    int x = 3;
+};
+
+class Right {
+public:
+    int y = 9;
+};
+
+class Combined : public Left, public Right {
+};
+
+int main() {
+    Combined c;
+    cout << c.x * c.y << endl;
+    return 0;
+}
