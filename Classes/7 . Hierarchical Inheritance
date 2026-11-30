@@ -1,0 +1,24 @@
+#include <iostream>
+using namespace std;
+
+class Root {
+public:
+    int x = 3;
+};
+
+class BranchA : public Root {
+public:
+    int y = 9;
+};
+
+class BranchB : public Root {
+public:
+    int y = 7;
+};
+
+int main() {
+    BranchA a;
+    BranchB b;
+    cout << a.x + a.y << " " << b.x + b.y << endl;
+    return 0;
+}
