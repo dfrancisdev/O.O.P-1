@@ -1,0 +1,17 @@
+// public & private
+# include <iostream>
+using namespace std;
+
+class Pair{
+private:
+    int x =6, y = 9;
+public:
+    int sum(){return x + y;}
+
+};
+int main(){
+    Pair p;
+    cout << p.sum() ;
+
+    return 0;
+}
