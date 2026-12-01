@@ -1,0 +1,21 @@
+// claas & for loop
+# include <iostream>
+using namespace std;
+
+class Repeater{
+public:
+    int x = 1, y= 4, i;
+public:
+    void printRange(){
+        for (int i = x; i <= y; i ++){
+            
+        cout << i << " ";
+    
+        };}
+    
+};
+int main(){
+    Repeater r;
+    r.printRange();
+    
+    return 0;}
