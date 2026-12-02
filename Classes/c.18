@@ -1,0 +1,16 @@
+// for loop & if
+#include <iostream>
+using namespace std;
+
+int main() {
+    int x = 1, y = 8, evenCount = 0, i;
+
+    for (i = x; i <= y; i++) {
+        if (i % 2 == 0) {
+            evenCount++;
+            
+        }
+    } cout << evenCount ;
+    
+    return 0;
+}
