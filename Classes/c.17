@@ -1,0 +1,19 @@
+// class & if else
+# include <iostream>
+using namespace std;
+class Compare{
+public:
+    int x = 6, y = 6;
+public:
+    void showMatch(){
+        if (x == y)
+            cout << "Equal";
+        else
+            cout << "Different";
+    }
+};
+int main(){
+    Compare c;
+    c.showMatch();
+    return 0;
+}
