@@ -1,0 +1,21 @@
+// class + if
+# include <iostream>
+using namespace std;
+
+class Base{
+public:
+    int x = 10;
+};
+class Derived : public Base{
+public:
+    int y = 20;
+};
+int main(){
+    Derived d;
+    if (d.x + d.y > 25)
+        cout << "High"<< '\n';
+    else 
+        cout << "Low";
+    
+    return 0;
+}
