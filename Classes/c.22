@@ -1,0 +1,23 @@
+# include <iostream>
+using namespace std;
+
+class Box{
+public:
+    int x,y;
+
+    Box (int a ,int b){
+        x = a;
+        y = b;
+        
+    }
+    ~Box(){
+        cout<< "done" ;
+    }
+};
+int main(){
+    Box b (7 , 5);
+    cout << b.x + b.y << " ";
+
+    
+    return 0;
+}
