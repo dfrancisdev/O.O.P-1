@@ -1,0 +1,22 @@
+// ambiguity
+#include <iostream>
+using namespace std;
+
+class Left {
+public:
+    int x = 3;
+};
+
+class Right {
+public:
+    int x = 9;
+};
+
+class Both : public Left, public Right {
+};
+
+int main() {
+    Both b;
+    cout << b.Left::x << " " << b.Right::x << endl;
+    return 0;
+}
