@@ -1,0 +1,18 @@
+# include <iostream>
+using namespace std;
+
+class First {
+public:
+    int x = 6;
+};
+class Second{
+public:
+    int x = 4;
+    
+};
+class Join : public First , public Second{};
+int main(){
+    Join j;
+    cout << j.First::x << " " << j.Second::x ;
+    return 0;
+}
