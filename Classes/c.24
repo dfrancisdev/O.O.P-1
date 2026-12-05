@@ -1,0 +1,19 @@
+# include <iostream>
+using namespace std;
+
+class Alpha{
+public:
+    int x = 6;
+    
+};
+class Beta{
+public:
+    int X = 4;
+    
+};
+class Gamma : public Alpha, public Beta{};
+int main(){
+    Gamma g;
+    cout << g.Alpha::x + g.Beta::X;
+    return 0;
+}
