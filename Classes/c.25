@@ -1,0 +1,19 @@
+// constructer & destructer
+# include <iostream>
+using namespace std;
+
+class Pair{
+public:
+    int x,y;
+    Pair(int a, int b){
+     x = a;
+     y = b;}
+        ~Pair(){cout << "cleaned" << endl;}
+
+    
+};
+int main(){
+    Pair p(9,3);
+    cout << p.x - p.y << endl;
+    return 0;
+}
