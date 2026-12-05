@@ -1,0 +1,35 @@
+// peek and push
+#include <stdio.h>
+#define SIZE 5
+
+int stack[SIZE];
+int top = -1;
+
+void push(int val) {
+    if (top == SIZE - 1) {
+        printf("Stack Overflow! Cannot push %d\n", val);
+        return;
+    }
+    stack[++top] = val;
+}
+
+int peek() {
+    if (top == -1) {
+        printf("Stack is empty\n");
+        return -1;
+    }
+    return stack[top];
+}
+
+int main() {
+    push(10);
+    printf("After push(10), peek = %d (top = %d)\n", peek(), top);
+
+    push(20);
+    printf("After push(20), peek = %d (top = %d)\n", peek(), top);
+
+    push(30);
+    printf("After push(30), peek = %d (top = %d)\n", peek(), top);
+
+    return 0;
+}
