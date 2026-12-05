@@ -1,0 +1,29 @@
+// class, for loop , if else
+# include <iostream>
+using namespace std;
+
+class Base{
+protected:
+    int x = 2, y = 10;
+    
+};
+class Derived : public Base{
+public:
+    int i;
+    int sum;
+    int sumEven(){ for ( i = x;  i <= y;  i++ )
+        if ( i % 2 == 0){
+        sum += i;
+        }
+    return sum;
+        
+        
+                 }
+};
+int main(){
+    Derived d;
+    cout << d.sumEven();
+   
+    
+    return 0;
+}
