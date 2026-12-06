@@ -1,0 +1,17 @@
+# include<iostream>
+using namespace std;
+
+class arithmetic{
+public:
+    int x = 5, y = 7, z = 10, p;
+    void product(){
+        p = x*y*z;
+        cout << "product = "<< p;
+    }
+};
+int main(){
+    arithmetic a;
+    a.product();
+    
+    return 0;
+}
