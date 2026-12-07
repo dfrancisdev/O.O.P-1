@@ -1,0 +1,28 @@
+#include <iostream>
+using namespace std;
+
+class Box {
+protected:
+    int x;
+    int y;
+
+public:
+    Box(int a, int b) {
+        x = a;
+        y = b;
+    }
+
+    // Declared as a friend, NOT a member function of Box
+    friend int addBox(Box b);
+};
+
+// Defined outside the class without Box::
+int addBox(Box b) {
+    return b.x + b.y;
+}
+
+int main() {
+    Box myBox(4, 9);
+    cout << addBox(myBox) << endl;
+    return 0;
+}
