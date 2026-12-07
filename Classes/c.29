@@ -1,0 +1,22 @@
+# include <iostream>
+ using namespace std;
+
+class Vault{
+protected:
+    int x =20, y = 7;
+
+    friend int diffVault(Vault v);
+};
+
+int diffVault(Vault v){
+return v.x - v.y;}
+
+int main(){
+    Vault v;
+    diffVault(v);
+    cout <<  diffVault(v) ; 
+    
+
+    
+    return 0;
+}
