@@ -1,0 +1,26 @@
+#include <iostream>
+using namespace std;
+
+class LoopCheck {
+public:
+    int x = 1;
+    int y = 6;
+
+    int run() {
+        int total = 0;
+        for (int i = x; i <= y; i++) {   // Loop component
+            if (i % 2 == 0) {             // Condition component
+                total += i;
+            } else {
+                total += 0;
+            }
+        }
+        return total;
+    }
+};
+
+int main() {
+    LoopCheck obj;
+    cout << obj.run() << endl;
+    return 0;
+}
